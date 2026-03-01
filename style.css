@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  background-color: floralwhite;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.separador {
+  border-bottom: 2px solid silver;
+  width: 85%;
+}
+
+.dados-ini {
+  margin-left: 0;
+  line-height: 10px;
+  text-align: left;
+}
+
+.nome {
+  margin-top: 25px;
+  font-size: 30px;
+  text-decoration: underline;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.destacar {
+  font-weight: bold;
+  margin: 0;
+  margin-left: 0;
+}
+
+.alin {
+  margin: 0;
+  margin-left: 0;
+}
+
+h2 {
+  margin-top: 25px;
+  font-size: 18px;
+}
+
+h3 {
+  font-size: 15px;
+}
+
+p {
+  text-indent: 30px;
+  margin-bottom: 8px;
+  margin-right: 100px;  
+}
+
+footer{
+  margin-top: 50px;
+  font-size: 12px;
+  text-align: right;
+}
