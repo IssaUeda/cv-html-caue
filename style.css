@@ -5,27 +5,35 @@
   font-family: "Inter", sans-serif;
   background-color: floralwhite;
   margin-left: 20px;
-  margin-right: 20px;
-  margin-top: 5px;
-  margin-bottom: 5px;
+  margin-right: 8px;
+  margin-top: 8px;
+  margin-bottom: 10px;
+
+}
+
+.objetivo {
+  text-align: center;
+  font-size: 17px;
 }
 
 .separador {
-  border-bottom: 2px solid silver;
-  width: 85%;
+  border-bottom: 1.7px solid black;
+  width: 93%;
 }
 
 .dados-ini {
   margin-left: 0;
-  line-height: 10px;
   text-align: left;
+  font-size: 14.5px;
+  padding-left: 30px;
+  text-indent: -0px;
 }
 
 .nome {
   margin-top: 25px;
-  font-size: 30px;
-  text-decoration: underline;
-  text-align: center;
+  font-size: 22px;
+
+  text-align: left;
   margin-bottom: 30px;
 }
 
@@ -33,11 +41,19 @@
   font-weight: bold;
   margin: 0;
   margin-left: 0;
+  text-align: left;
 }
 
 .alin {
-  margin: 0;
-  margin-left: 0;
+  padding-left: 30px;
+  text-indent: -0px;
+  text-align: left;
+}
+
+.paragraf {
+  padding-left: 30px;
+  text-indent: -0px;
+  text-align: left;
 }
 
 h2 {
@@ -52,11 +68,13 @@ h3 {
 p {
   text-indent: 30px;
   margin-bottom: 8px;
-  margin-right: 100px;  
+  margin-right: 80px;
+  text-align: left;
 }
 
-footer{
+
+footer {
   margin-top: 50px;
   font-size: 12px;
-  text-align: right;
+  text-align: end;
 }
